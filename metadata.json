@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday My Sakha",
+  "description": "An interactive, mobile-friendly birthday website with games, stories, and surprises for my Sakha.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
